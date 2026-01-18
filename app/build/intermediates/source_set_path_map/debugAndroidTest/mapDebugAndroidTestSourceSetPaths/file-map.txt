@@ -1,0 +1,4 @@
+com.example.livetv.test.app-androidTest-0 /Users/vishnugautam/Documents/trae_projects/live TV No1/app/build/generated/res/resValues/androidTest/debug
+com.example.livetv.test.app-mergeDebugAndroidTestResources-1 /Users/vishnugautam/Documents/trae_projects/live TV No1/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.example.livetv.test.app-mergeDebugAndroidTestResources-2 /Users/vishnugautam/Documents/trae_projects/live TV No1/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.example.livetv.test.app-debugAndroidTest-3 /Users/vishnugautam/Documents/trae_projects/live TV No1/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

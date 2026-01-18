@@ -1,0 +1,4 @@
+#Sat Dec 20 11:16:38 IST 2025
+base.0=/Users/vishnugautam/Documents/trae_projects/live TV No1/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

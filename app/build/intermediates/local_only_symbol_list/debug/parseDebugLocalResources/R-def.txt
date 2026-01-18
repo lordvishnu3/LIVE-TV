@@ -1,0 +1,21 @@
+R_DEF: Internal format may change without notice
+local
+color bg
+color on_primary
+color primary
+color primary_dark
+color surface
+drawable logo
+drawable logo_foreground
+id logo
+id playerView
+id recycler
+id search
+id title
+layout activity_main
+layout activity_player
+layout item_channel
+mipmap ic_launcher
+string app_name
+style Theme.LiveTV
+style Theme.LiveTV.NoActionBar
